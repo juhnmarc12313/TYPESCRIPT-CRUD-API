@@ -1,0 +1,10 @@
+{
+    "database":{
+    "host": "localhost",
+    "user": "root",
+    "password": "",
+    "database": "typescrit-crud-api",
+    "port": 3306
+    },
+    "jwtSecret": "change-this-in-production-123!"
+}
